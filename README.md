@@ -1,5 +1,5 @@
 # AoC
-![](https://img.shields.io/badge/stars%20⭐-156-yellow)
+![](https://img.shields.io/badge/stars%20⭐-158-yellow)
 
 This repository contains my personal solutions to the [Advent Of Code](https://adventofcode.com) challenges.
 
